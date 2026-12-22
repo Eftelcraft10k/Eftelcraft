@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eftelcraft- Wordt doorgestuurd...</title>
+    <style>
+        body {
+            background-color: #111;
+            color: #bfa15f;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .loader {
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="loader">
+        <p>pagina wordt geladen...</p>
+        <h7>Als je deze pagina voor langere tijd ziet, herlaad het tabblad </h7>
+    </div>
+
+    <script>
+        
+        const links = [
+  'https://webtinq.nl/stable/index.html'
+  ];
+
+        
+        const randomIndex = Math.floor(Math.random() * links.length);
+        const randomUrl = links[randomIndex];
+
+        
+        window.location.replace(randomUrl);
+    </script>
+</body>
+</html>
