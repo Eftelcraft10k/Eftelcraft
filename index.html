@@ -1,120 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage - Eftelcraft</title>
-    <link rel="stylesheet" type="text/css" href="/eftelcraft/css/style.css">
-    <script type="text/javascript" src="/eftelcraft/js/script.js"></script>
+    <title>Mini Eftepedia - Wordt doorgestuurd...</title>
+    <style>
+        body {
+            background-color: #111;
+            color: #bfa15f;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .loader {
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
-    <header>
-          <nav>
-            <ul>
-                <li><a href="/eftelcraft/index.html">home</a></li>
-                <li><a href="/eftelcraft/blog.html">Blogs</a></li>
-                <li><a href="/eftelcraft/videos.html">Video's</a></li>
-                <li><a href="/eftelcraft/staff.html">Staff</a></li>
-                <li><a href="/eftelcraft/contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>    
-  
-    <section id="hero">
-        <p>Welkom in Eftelcraft! De Efteling in vanilla Minecraft!</p>
-        <h1>Server IP: <span id="server-ip">play.Eftelcraft.nl</span></h1>
-        <p>Versie: <span id="player-count">26.4</span></p>
-    </section>
-<!--    <h2>Event countdown</h2>
-    <section id="special">
-            <div class="timer-container">
-        <h2>Symbolica opent over:</h2>
-        <div class="timer">
-            <div class="time-box">
-                <span id="days">00</span>
-                <span class="label">Dagen</span>
-            </div>
-            <div class="time-box">
-                <span id="hours">00</span>
-                <span class="label">uren</span>
-            </div>
-            <div class="time-box">
-                <span id="minutes">00</span>
-                <span class="label">Minuten</span>
-            </div>
-            <div class="time-box">
-                <span id="seconds">00</span>
-                <span class="label">Seconden</span>
-            </div>
-        </div>
+
+    <div class="loader">
+        <p>pagina wordt geladen...</p>
+        <h7>Als je deze pagina voor langere tijd ziet, herlaad het tabblad </h7>
     </div>
-    <h3></h3>
-                <a href="/eftelcraft/uitnodiging-symbolica.html" class="btn-back">check uw uitnodiging</a>
-                
-<script>
-            // 1. Stel de doeldatum in (Jaar, Maand [0-11], Dag, Uur, Minuut, Seconde)
-        const targetDate = new Date("July 30, 2026 17:00:00").getTime();
 
-        // 2. Update de timer elke seconde
-        const timerInterval = setInterval(function() {
-            const now = new Date().getTime();
-            const difference = targetDate - now;
+    <script>
+        // De lijst met alle Mini Eftepedia links
+        const links = [
+  'https://webtinq.nl/eftelcraft/index.html'
+  ];
 
-            // 3. Bereken de tijd voor dagen, uren, minuten en seconden
-            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+        // Kies direct een willekeurige index en URL
+        const randomIndex = Math.floor(Math.random() * links.length);
+        const randomUrl = links[randomIndex];
 
-            // 4. Toon het resultaat in de HTML-elementen
-            document.getElementById("days").innerText = String(days).padStart(2, '0');
-            document.getElementById("hours").innerText = String(hours).padStart(2, '0');
-            document.getElementById("minutes").innerText = String(minutes).padStart(2, '0');
-            document.getElementById("seconds").innerText = String(seconds).padStart(2, '0');
-
-            // 5. Als de countdown klaar is, stop de interval
-            if (difference < 0) {
-                clearInterval(timerInterval);
-                document.querySelector(".timer-container").innerHTML = "<h2>De tiid is om!</h2>";
-            }
-        }, 1000);
-        
-</script>   -->
-    <section id="screenshots">
-        <h2>Screenshots</h2>
-        <div class="gallery">
-            <a href="https://webtinq.nl/eftelcraft/afbeeldingen/1000028319.jpg">
-  <img src="https://webtinq.nl/eftelcraft/afbeeldingen/1000028319.jpg" alt="Hooghmoed">
-</a>
-                         <a href="https://webtinq.nl/eftelcraft/afbeeldingen/1000023902.png">
-                             
-            <img src="https://webtinq.nl/eftelcraft/afbeeldingen/1000023902.png" alt="De Zes Zwanen">
-            </a>
-        </div>
-    </section>
-
-<h2> Nieuwste blog</h2>
-<a href="/eftelcraft/blog.html" class="news-card" style="text-decoration: none; color: inherit; display: block;">
-    <div class="news-content"> 
-            <span class="news-date">19 sep 2026</span>            
-            <h3>Eftelcraft bestaat 5 jaar!</h3>
-            <p>Hieperdepiep hoera! Eftelcraft bestaat 5 jaar! Voor onze verjaardag willen we iets aankondigen: We hebben een nieuw logo!</p>
-            
-    </div>
-</a>
-
-<h2>Nieuwste YouTube video:</h2>
-    
-<main class="video-grid">
-    <div class="video-card">
-        <iframe src="https://www.youtube.com/embed/saYiAcuEW7E"></iframe>
-        <h3>Ontdek Eftelcraft #13 Symbolica</h3>
-        <p>De onride van Symbolica.</p>
-    </div>
-    </main>
-    <footer class="">
-        <p>&copy; 2026 Eftelcraft. Alle rechten voorbehouden.</p>
-    </footer>
-    
+        // Stuur de bezoeker direct door
+        window.location.replace(randomUrl);
+    </script>
 </body>
 </html>
